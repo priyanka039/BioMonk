@@ -5,6 +5,8 @@ A production-ready Learning Management System for **BioMonk** — NEET Biology c
 - **Students:** study materials, timed tests, progress, error book, batch announcements
 - **Coach:** password-protected admin panel at `/admin` (no Supabase dashboard needed for day-to-day work)
 
+Tests use Vitest (see vitest.config.ts).
+
 ---
 
 ## Quick start (local)
